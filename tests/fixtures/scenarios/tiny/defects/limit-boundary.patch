@@ -1,0 +1,6 @@
+--- a/app/limits.py
++++ b/app/limits.py
+@@ -1,2 +1,2 @@
+ def within_limit(amount: int, limit: int) -> bool:
+-    return amount <= limit
++    return amount < limit

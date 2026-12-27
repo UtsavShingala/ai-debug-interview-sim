@@ -1,0 +1,21 @@
+{
+  "name": "tiny",
+  "image": "debugsim-tiny",
+  "install_cmd": ["pip", "install", "--no-cache-dir", "pytest"],
+  "test_cmd": ["python", "-m", "pytest"],
+  "failure_parser": "junit",
+  "format": {"time_limit_seconds": 60, "bug_count": 1, "trap_kind": "hint"},
+  "visible_tests": ["tests/visible"],
+  "hidden_tests": ["tests/hidden"],
+  "defect_sites": [
+    {
+      "id": "limit-boundary",
+      "category": "off-by-one",
+      "file": "app/limits.py",
+      "line_start": 2,
+      "line_end": 2,
+      "patch": "defects/limit-boundary.patch"
+    }
+  ],
+  "traps": []
+}

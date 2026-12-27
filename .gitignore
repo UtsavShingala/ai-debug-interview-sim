@@ -1,0 +1,28 @@
+# Private notes, specs and anything not meant for the public repo
+private/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+
+# Node
+node_modules/
+dist/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Tool caches and local interview sessions
+.ruff_cache/
+.debugsim/
